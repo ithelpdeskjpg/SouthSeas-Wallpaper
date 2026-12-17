@@ -28,6 +28,51 @@
       "recurrence": "none",
       "priority": 1,
       "enabled": true
+    },
+    {
+      "name": "Samoa Language Week",
+      "image": "04-SamoaLanguageWeek.png",
+      "startDate": "2026-05-31",
+      "endDate": "2026-06-06",
+      "recurrence": "none",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "name": "Cook Islands Māori Language Week",
+      "image": "05-CookIslandsLanguageWeek.png",
+      "startDate": "2026-08-02",
+      "endDate": "2026-08-08",
+      "recurrence": "none",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "name": "Tonga Language Week",
+      "image": "06-TongaLanguageWeek.png",
+      "startDate": "2026-08-16",
+      "endDate": "2026-08-22",
+      "recurrence": "none",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "name": "Tuvalu Language Week",
+      "image": "07-TuvaluLanguageWeek.png",
+      "startDate": "2026-09-27",
+      "endDate": "2026-10-03",
+      "recurrence": "none",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "name": "Fijian Language Week",
+      "image": "08-FijianLanguageWeek.png",
+      "startDate": "2026-10-04",
+      "endDate": "2026-10-10",
+      "recurrence": "none",
+      "priority": 1,
+      "enabled": true
     }
   ]
 }
