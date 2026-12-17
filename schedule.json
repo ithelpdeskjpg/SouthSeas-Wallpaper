@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "defaultImage": "lockscreen.png",
+  "campaigns": [
+    {
+      "name": "Christmas",
+      "image": "01-Christmas.png",
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "recurrence": "yearly",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "name": "Waitangi Day",
+      "image": "02-WaitangiDay.png",
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-07",
+      "recurrence": "none",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "name": "Easter",
+      "image": "03-Easter.png",
+      "startDate": "2027-03-22",
+      "endDate": "2027-03-30",
+      "recurrence": "none",
+      "priority": 1,
+      "enabled": true
+    }
+  ]
+}
