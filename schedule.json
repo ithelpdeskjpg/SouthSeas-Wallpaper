@@ -5,9 +5,9 @@
     {
       "name": "Christmas",
       "image": "01-Christmas.png",
-      "startDate": "2026-12-01",
-      "endDate": "2027-01-31",
-      "recurrence": "yearly",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30",
+      "recurrence": "none",
       "priority": 1,
       "enabled": true
     },
